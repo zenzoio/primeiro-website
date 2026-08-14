@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <nav>
+  <a href="#">Sobre</a>
+  
+    <a href="#">Serviços</a>
+<div id="contato">
+    <a href="#">Contato</a>
+</div>
+</nav>
+
+    <header>
+        <div class="center">
+            <img src="./img/logo.png"></img>
+        </div>
+        <h1>Spotify</h1>
+        <h2>Aplicativo de Musica</h2>
+    </header>
+
+    <main>
+     <div class="card"> 
+        <section>
+         <div id="sobre">
+             <h3>Sobre</h3>
+            <p>
+                O Spotify é uma das maiores plataformas de streaming de música do mundo, criada para facilitar o acesso a milhões de músicas, podcasts e conteúdos de áudio em um só lugar. Com ele, os usuários podem ouvir seus artistas favoritos, descobrir novas músicas e criar playlists personalizadas de acordo com seu gosto.
+
+O aplicativo funciona tanto de forma gratuita quanto por meio de uma assinatura premium. Na versão gratuita, o usuário pode ouvir músicas com anúncios e algumas limitações, enquanto a versão paga oferece vantagens como reprodução sem anúncios, opção de pular faixas ilimitadamente e ouvir músicas offline.
+
+Além disso, o Spotify utiliza algoritmos inteligentes que recomendam conteúdos com base no que você mais escuta, tornando a experiência mais personalizada. Recursos como “Descobertas da Semana” e playlists automáticas ajudam o usuário a explorar novos estilos e artistas com facilidade.
+
+Disponível para celulares, computadores e até smart TVs, o Spotify se tornou uma referência no consumo de música digital, sendo uma escolha prática e moderna para quem gosta de estar sempre conectado ao mundo da música.
+            </p>
+         </div>
+        </section>
+     </div>  
+        <section>
+            <div id="servicos">
+            <h3>Funcionalidades do Spotify</h3>
+
+<ul class="features">
+
+  <li>
+    <div class="title">🎧 Reprodução de músicas</div>
+    <div class="desc">Ouça milhões de músicas quando quiser.</div>
+  </li>
+
+  <li>
+    <div class="title">📀 Criação de playlists</div>
+    <div class="desc">Organize suas músicas favoritas em playlists.</div>
+  </li>
+
+  <li>
+    <div class="title">🔥 Recomendações</div>
+    <div class="desc">Receba sugestões baseadas no seu gosto musical.</div>
+  </li>
+
+  <li>
+    <div class="title">📥 Modo offline</div>
+    <div class="desc">Baixe músicas e ouça sem internet.</div>
+  </li>
+
+  <li>
+    <div class="title">🎙️ Podcasts</div>
+    <div class="desc">Acesse conteúdos exclusivos em áudio.</div>
+  </li>
+
+  <li>
+    <div class="title">⏯️ Controle de reprodução</div>
+    <div class="desc">Pause, avance e repita músicas facilmente.</div>
+  </li>
+
+  <li>
+    <div class="title">📱 Integração com dispositivos</div>
+    <div class="desc">Use no celular, PC, TV e mais.</div>
+  </li>
+
+  <li>
+    <div class="title">🔗 Spotify Connect</div>
+    <div class="desc">Controle a música em outros dispositivos.</div>
+  </li>
+
+  <li>
+    <div class="title">🔁 Modo aleatório</div>
+    <div class="desc">Reproduza músicas de forma aleatória.</div>
+  </li>
+
+  <li>
+    <div class="title">📤 Compartilhamento</div>
+    <div class="desc">Compartilhe músicas com seus amigos.</div>
+  </li>
+
+</ul>
+            </section>
+    </main>
+    </div>
+    <footer>
+  <div class="footer-content">
+    <img src="./img/logo cinza.png" class="footer-logo">
+
+    <p>📧 contato@spotifyfake.com</p>
+    <p>📱 (98) 8002-8922-</p>
+
+    <p class="copy">© 2026 - Projeto fictício</p>
+  </div>
+</footer>
+<script>
+  const items = document.querySelectorAll('.features li');
+
+  items.forEach(item => {
+    item.addEventListener('click', () => {
+
+      items.forEach(i => i.classList.remove('active'));
+
+      item.classList.toggle('active');
+
+    });
+  });
+</script>
+</body>
+</html>
